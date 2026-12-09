@@ -1,0 +1,9 @@
+{
+  "appId": "kr.haenamdong.dmzguardian",
+  "appName": "2033 DMZ 지킴이",
+  "webDir": "www",
+  "backgroundColor": "#e6e5df",
+  "android": {
+    "allowMixedContent": false
+  }
+}
